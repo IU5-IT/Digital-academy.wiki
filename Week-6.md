@@ -102,7 +102,7 @@ end_time
 
 Функция create_booking должна обладать следующей сигнатурой:
 ```python
-create_booking(room_name, start, end) -> str,
+create_booking(room_name, start, end) -> str
 ```
 где аргументы - это те же аргументы, которые принимает конструктор Booking, а выходная строка - это json определенного формата, который описан чуть ниже по тексту.
 
@@ -156,8 +156,8 @@ print(result)
 ```
 Примечания
 
-```python
 Пример написания функции create_booking:
+```python
 from api import register_booking
 
 def create_booking(room_name, start, end):
